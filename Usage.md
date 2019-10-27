@@ -81,7 +81,7 @@ It is also possible to insert Emoji and upload images by clicking on certain ico
 
 ### Message Content
 All messages in the room are visible in the central window, each message has specific actions.
-Separate Emoji, Like, Dislike, Delete(_removal with the option just for you or for everyone_) and Edit(_if you are the author of this post_).
+Separate **Emoji**, **Like**, **Dislike**, **Delete**(_removal with the option just for you or for everyone_) and **Edit**(_if you are the author of this post_).
 
 ***
 
