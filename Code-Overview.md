@@ -31,7 +31,7 @@ Renders routes pointing to their associated components:
   </Switch>
 ```
 
-**API**  
+**API request example**  
 File: `utils/api/`
 API requests examples:
 ```javascript
@@ -53,7 +53,9 @@ Also used Actions and Reducers, in the Constant folder written all action consta
 Most `mapStateToProps `won't be mentionned, as there are fairly simple. Take some objects, use them in render.
 `mapDispatchToProps `will be referred to as "handlers". Some will emerge as common ones. Dispatching some specific handlers on some specific lifecylce methods will also emerge as a pattern.
 
-**Components**  
+***
+
+### Components  
 The main component in applications is a Route.tsx that selects what to display the Main page(`Content.tsx`) or Login page(`Auth.tsx`).  
 If user isAuth open Main Content Page, if not go to _Login_ or _Register_.
 
